@@ -1,0 +1,188 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:time:time:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "bash",
+      "coreutils",
+      "gcc",
+      "gnupg2",
+      "make",
+      "sed",
+      "texinfo"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/time@1.9-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "096a9444f44434547f5ef3623c00a996ae1629426147bf082b34bb89c7e50d86",
+  "metadata_format": 2,
+  "package_dir": "time",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/time.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "time-1.9.tar.gz",
+        "gost12": "a439425f9493561f5e1d52b4380ddb8491ae4d7f5950cc79e4a9405cdb6b3419",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "time-1.9.tar.gz",
+        "remote_url": "https://ftp.gnu.org/gnu/time/time-1.9.tar.gz",
+        "sha256": "fbacf0c81e62429df3e33bda4cee38756604f18e01d977338e23306a3e3b521e",
+        "size": 596779,
+        "token": "https://ftp.gnu.org/gnu/time/time-1.9.tar.gz",
+        "wanted": "time-1.9.tar.gz"
+      },
+      {
+        "dst_name": "time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch",
+        "gost12": "d6fa2aaafcb63009b9e5a797ec6068e9d4eb18787cf29e54c9572d072f31f8c6",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch",
+        "sha256": "084ead78afaee9015968ef3d14a82efa94e4f728e77a0642bdd7f46ceaf30083",
+        "size": 2929,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch",
+        "wanted": "time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch"
+      },
+      {
+        "dst_name": "time-1.9-Improve-info-directory-index-entry-description.patch",
+        "gost12": "b312d9559e6da987b33fb3fc4eafea8db88cf95b98299ccfc591480eff4c89ee",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "time-1.9-Improve-info-directory-index-entry-description.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Improve-info-directory-index-entry-description.patch",
+        "sha256": "5fe55da8bd8a1912f47cc5546e4efac547a3dbe23440afc4b302507761283005",
+        "size": 873,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Improve-info-directory-index-entry-description.patch",
+        "wanted": "time-1.9-Improve-info-directory-index-entry-description.patch"
+      },
+      {
+        "dst_name": "time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch",
+        "gost12": "13250d4d6ab1fc2d5689636abcda868deded480042f40228842b1e9ab29e9357",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch",
+        "sha256": "3ad026d72c766c08f25607ccc38b3fac4c0e7ac7e28730b9279beb2a44553ca4",
+        "size": 6645,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch",
+        "wanted": "time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch"
+      },
+      {
+        "dst_name": "time-1.9-Close-outfp-before-exec.patch",
+        "gost12": "cac4bf93a92621a7bf76b2701dff8c88481b72f483892e618ea140f2dd732362",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "time-1.9-Close-outfp-before-exec.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Close-outfp-before-exec.patch",
+        "sha256": "5c7c8dfb08efc3e771480cb4e2f883775ab0920da15d9964f1de44bcb00acf54",
+        "size": 1086,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Close-outfp-before-exec.patch",
+        "wanted": "time-1.9-Close-outfp-before-exec.patch"
+      },
+      {
+        "dst_name": "time-1.9-drop-flawed-rss-test.patch",
+        "gost12": "39b392aeefddc80c5f5c82b4678e1af37a7be0aea45a40b52d003a2fedfdcd86",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "time-1.9-drop-flawed-rss-test.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-drop-flawed-rss-test.patch",
+        "sha256": "626cb3c931f0e35088b35080eea2c5b7c0e32ee76d8ed1593ab9e75eb72f886a",
+        "size": 332,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-drop-flawed-rss-test.patch",
+        "wanted": "time-1.9-drop-flawed-rss-test.patch"
+      },
+      {
+        "dst_name": "time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch",
+        "gost12": "0e921df464a38263f1a800251efd6abab32de610fe6e6543b8317e27e243ce27",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch",
+        "sha256": "d2c7a74b3c448cfd0a8dc590e634e33caadd91a112537cc96ee4e860c100b598",
+        "size": 1685,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch",
+        "wanted": "time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch"
+      },
+      {
+        "dst_name": "time-1.9-Fix-compiling-with-GCC15.patch",
+        "gost12": "c4541939f9462abf388d63b93af236a66511837c6af64bdfa39f1a5d2748c67f",
+        "index": 6,
+        "kind": "Patch",
+        "pool_path": "time-1.9-Fix-compiling-with-GCC15.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Fix-compiling-with-GCC15.patch",
+        "sha256": "a4d30871be10bb5c5a89b1a9e1a32a7883af2142982c5632b993478da837e82b",
+        "size": 937,
+        "token": "https://src.fedoraproject.org/rpms/time/raw/rawhide/f/time-1.9-Fix-compiling-with-GCC15.patch",
+        "wanted": "time-1.9-Fix-compiling-with-GCC15.patch"
+      }
+    ],
+    "patches_total": 7,
+    "sources_total": 1,
+    "total": 8
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.9-1",
+    "gost12": "6a54da3d71bc93035e37dcd9d1f0d091d025be3abae81fdd473fa36bead904d0",
+    "license": "GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later",
+    "name_tag": "time",
+    "preprocessed_sha256": "f96c3d3ce0dab6dbbc73d827c99f0130e92512bdf667a293ac52fe76e41dee00",
+    "release": "1",
+    "sha256": "ac4cd07bef69f05d39cee25b6c5d0ea29057995c05f6fa60037658a37dffc270",
+    "summary": "Resource usage measurement tool (GNU Time)",
+    "url": "https://www.gnu.org/software/time/",
+    "version": "1.9"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "src.fedoraproject.org",
+      "www.gnu.org"
+    ]
+  }
+}

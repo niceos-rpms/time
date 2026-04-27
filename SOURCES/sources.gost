@@ -1,0 +1,8 @@
+d6fa2aaafcb63009b9e5a797ec6068e9d4eb18787cf29e54c9572d072f31f8c6  time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch
+cac4bf93a92621a7bf76b2701dff8c88481b72f483892e618ea140f2dd732362  time-1.9-Close-outfp-before-exec.patch
+c4541939f9462abf388d63b93af236a66511837c6af64bdfa39f1a5d2748c67f  time-1.9-Fix-compiling-with-GCC15.patch
+0e921df464a38263f1a800251efd6abab32de610fe6e6543b8317e27e243ce27  time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch
+b312d9559e6da987b33fb3fc4eafea8db88cf95b98299ccfc591480eff4c89ee  time-1.9-Improve-info-directory-index-entry-description.patch
+13250d4d6ab1fc2d5689636abcda868deded480042f40228842b1e9ab29e9357  time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch
+39b392aeefddc80c5f5c82b4678e1af37a7be0aea45a40b52d003a2fedfdcd86  time-1.9-drop-flawed-rss-test.patch
+a439425f9493561f5e1d52b4380ddb8491ae4d7f5950cc79e4a9405cdb6b3419  time-1.9.tar.gz

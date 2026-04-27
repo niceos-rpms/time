@@ -1,0 +1,70 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "time",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.9-1",
+        "old": "1.9-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "time",
+        "old": "time"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.9",
+        "old": "1.9"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 8,
+      "old_total": 8,
+      "removed": [],
+      "unchanged": [
+        "time-1.8-Prefer-clock_gettime-CLOCK_MONOTONIC.patch",
+        "time-1.9-Close-outfp-before-exec.patch",
+        "time-1.9-Fix-compiling-with-GCC15.patch",
+        "time-1.9-Fix-formatting-a-trailing-backslash-and-a-percent-si.patch",
+        "time-1.9-Improve-info-directory-index-entry-description.patch",
+        "time-1.9-Use-kibibytes-instead-of-kilobytes-in-a-documentatio.patch",
+        "time-1.9-drop-flawed-rss-test.patch",
+        "time-1.9.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "ac4cd07bef69f05d39cee25b6c5d0ea29057995c05f6fa60037658a37dffc270",
+      "exists_in_core": true,
+      "new_sha256": "ac4cd07bef69f05d39cee25b6c5d0ea29057995c05f6fa60037658a37dffc270",
+      "old_lock_sha256": "ac4cd07bef69f05d39cee25b6c5d0ea29057995c05f6fa60037658a37dffc270"
+    },
+    "spec_file": "time.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "time",
+  "run_id": "20260427T175349Z"
+}
